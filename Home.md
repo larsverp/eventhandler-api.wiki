@@ -8,5 +8,5 @@ The API is reachable via ``URL/api/{endpoint}``. **The returned data is always i
 `{name of what to insert here}` means, insert something here. Don't copy the `{}` along!
 
 ## Current endpoints:
-- `/users/login` **(Only Post)**
-- `/events` **(Get, Post and Put)**
+- `/users/login` **(Only Post)** [click here](https://github.com/larsverp/eventhandler-api/wiki/Authentication)
+- `/events` **(Get, Post and Put)** [click here](https://github.com/larsverp/eventhandler-api/wiki/Events)
