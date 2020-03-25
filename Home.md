@@ -1,7 +1,7 @@
 # Eventhandler API :lock:
 API used to communicate between application and database. Build for RockStars IT.
 
-The API is reachable via ``URL/api/{endpoint}``. **The returned data is always in JSON format.**
+The API is reachable via ``https://eventhandler-api.herokuapp.com/api/{endpoint}``. **The returned data is always in JSON format.**
 
 :rotating_light:If an endpoint requires data in the body, this is shown underneath the endpoint.:rotating_light:
 
