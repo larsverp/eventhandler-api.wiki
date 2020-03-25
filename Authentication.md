@@ -6,7 +6,7 @@ Send a `POST request` to the `/users/login` endpoint. This endpoint requires a `
 **FOR TESTING PURPOSES ONLY:** You can use the following `username` and `password`:
 ```
 {
-    "username":"tiana.stroman@example.com",
+    "username":"test@test.com",
     "password":"password"
 }
 ```
