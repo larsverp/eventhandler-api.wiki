@@ -36,7 +36,13 @@ If the `username` and/or `password` do not match you will receive a `400 Bad req
 ```
 
 ### :closed_lock_with_key: How to authenticate a request:
-**Every request needs to be authenticated.** (The only exception is the ``/users/login`` endpoint.)
+**Almost every request needs to be authenticated.** 
+
+These requests do **not** need to be authenticated:
+- `/users/login`
+- `/users/register`
+- `/events`
+- `/events/[id]`
 
 You can authenticate the request via the header in your request. 
 
