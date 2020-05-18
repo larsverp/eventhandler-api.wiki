@@ -1,5 +1,5 @@
 # Eventhandler API :lock:
-API used to communicate between application and database. Build for RockStars IT.
+API used to communicate between application and database. Built for RockStars IT.
 
 The API is reachable via ``https://eventhandler-api.herokuapp.com/api/{endpoint}``. **The returned data is always in JSON format.**
 
