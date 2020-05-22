@@ -23,6 +23,6 @@
  [Categories](categories)
 
 # Points	
- [Point settings](point_set)
+ [Point settings](Point settings)
 
   
