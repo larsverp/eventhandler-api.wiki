@@ -13,13 +13,13 @@ The `tickets` endpoind is used to subscribe to an event. And creating and sendin
 
 ### :book: Get tickets(get method)
 The `get endpoints` do not use any body text.
-- `/api/tickets` returns all events, the user has a ticket from.
+- `/api/tickets` returns all tickets, containing an event_id.
 
 ##### :x: Errors:
 - `[]` - There are no tickets to show
 
 ##### :heavy_check_mark: On succes:
-`200 OK` - returns a JSON object with all events.
+`200 OK` - returns a JSON object with all tickets.
 
 <br>
 
@@ -48,7 +48,7 @@ The `post endpoints` **require** all body data as described.
 
 ### :no_good: Unsubscribe (post method)
 The `post endpoint` **require** all body data as described.
-- `/api/tickets/[ticket_id]` sets the ticket as unsubscribed.
+- `/api/tickets/unsubscribe/[ticket_id]` sets the ticket as unsubscribed.
   - `reason` (**required**, string, max:191)
   
 ##### :x: Errors:
