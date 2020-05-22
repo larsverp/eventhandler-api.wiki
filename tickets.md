@@ -46,8 +46,8 @@ The `post endpoints` **require** all body data as described.
 
 <br>
 
-### :no_good: Unsubscribe (delete method)
-The `delete endpoint` **require** all body data as described.
+### :no_good: Unsubscribe (post method)
+The `post endpoint` **require** all body data as described.
 - `/api/tickets/[ticket_id]` sets the ticket as unsubscribed.
   - `reason` (**required**, string, max:191)
   
