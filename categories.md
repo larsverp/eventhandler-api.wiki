@@ -93,7 +93,7 @@ The `delete endpoints` does not require any body data.
 
 ### 🧑‍🤝‍🧑 Get Categories followers (get method)
 The `get endpoints` does not require any body data.
-- `/api/categories/followers/{category_id}` returns the total followers of that host.
+- `/api/categories/followers/{category_id}` returns the total followers of that category.
   
 ##### :x: Errors:
 - Error is only thrown when the user is unauthenticated or the category doesn't exist.
