@@ -63,3 +63,42 @@ The `delete endpoint` does not require anything in the body.
 
 ##### :heavy_check_mark: On succes:
 `200 OK` - returns a JSON object with the removed category.
+
+<br>
+
+### 😃 Follow categories(post method)
+The `post endpoints` **require** all body data as described.
+- `/api/categories/follow` returns the data added to the DB.
+  - `category_id` (**required**, uuid, exists in category table) - The category_id from the category you want to follow.
+  
+##### :x: Errors:
+- Error is only thrown when the user is unauthenticated or the category doesn't exist.
+
+##### :heavy_check_mark: On succes:
+`201 Created` - returns a JSON object with the followed category data.
+
+<br>
+
+### 😞 Unfollow categories(delete method)
+The `delete endpoints` does not require any body data.
+- `/api/categories/unfollow/{category_id}` returns the unfollowed category data.
+  
+##### :x: Errors:
+- Error is only thrown when the user is unauthenticated or the category doesn't exist.
+
+##### :heavy_check_mark: On succes:
+`201 Created` - returns a JSON object with the unfollowed category data.
+
+<br>
+
+### 🧑‍🤝‍🧑 Get Categories followers (get method)
+The `get endpoints` does not require any body data.
+- `/api/categories/followers/{category_id}` returns the total followers of that host.
+  
+##### :x: Errors:
+- Error is only thrown when the user is unauthenticated or the category doesn't exist.
+
+##### :heavy_check_mark: On succes:
+`201 Created` - returns a JSON object with the total category followers.
+
+<br>
