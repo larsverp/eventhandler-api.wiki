@@ -1,6 +1,6 @@
 The `users` endpoint is used to list/update and remove users.
 
-**ALMOST ALL USERS ENDPOINT REQUIRE AN ADMIN AUTHORISATION** The `following` endpoint does not require admin authorisation.
+**ALMOST ALL USERS ENDPOINT REQUIRE AN ADMIN AUTHORISATION** The `following/{}` endpoint does not require admin authorisation.
 
 #### :page_facing_up: Checklist
 - [x] Create a get method, so the user can be shown.
@@ -70,10 +70,22 @@ The `delete endpoint` does not require anything in the body.
 
 ### 🧑‍🤝‍🧑 Get following hosts (get method)
 The `get endpoint` does not require anything in the body.
-- `/api/users/following` returns the hosts followed by the user.
+- `/api/users/following/hosts` returns the hosts followed by the user.
   
 ##### :x: Errors:
 `404 Not found` - The requested user does not exist
 
 ##### :heavy_check_mark: On succes:
 `200 OK` - returns a JSON object containing all hosts followed by the current user.
+
+<br>
+
+### 🧑‍🤝‍🧑 Get following categories (get method)
+The `get endpoint` does not require anything in the body.
+- `/api/users/following/categories` returns the categories followed by the user.
+  
+##### :x: Errors:
+`404 Not found` - The requested user does not exist
+
+##### :heavy_check_mark: On succes:
+`200 OK` - returns a JSON object containing all categories followed by the current user.
