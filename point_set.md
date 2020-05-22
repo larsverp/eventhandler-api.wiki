@@ -14,24 +14,30 @@ There should be no errors on the get endpoint
 <br>
 
 ### :pencil: update settings(put method)
-The `put endpoints` does not require all body data. Only add the fields you want to change. (Fields are the same as the post request)
-- `/api/categories/[category-id]` returns the changed category. - **ADMIN ONLY**
+The `put endpoints` does not require any body data. 
+- `/api/pointsettings` returns all current settings.
+The following fields and their expected value are available for changes:
+```
+'event_subscribe' => 'integer'
+'event_unsubscribe' => 'integer'
+'host_review_one_star' => 'integer'
+'host_review_two_star' => 'integer'
+'host_review_three_star' => 'integer'
+'host_review_four_star' => 'integer'
+'host_review_five_star' => 'integer'
+'cat_review_one_star' => 'integer'
+'cat_review_two_star' => 'integer'
+'cat_review_three_star' => 'integer'
+'cat_review_four_star' => 'integer'
+'cat_review_five_star' => 'integer'
+'tinder_like' => 'integer'
+'tinder_dislike' => 'integer'
+```
+
   
 ##### :x: Errors:
-- Errors are equal to the `create endpoint`
+- Errors will only be thrown when the body data does not exist the changeable values
 - **No error** will be thrown when the body is empty
 
 ##### :heavy_check_mark: On succes:
-`200 OK` - returns a JSON object with the category.
-
-<br>
-
-### :no_good: Remove category(delete method)
-The `delete endpoint` does not require anything in the body.
-- `/api/categories/[category-id]` removes the category and returns it. - **ADMIN ONLY**
-  
-##### :x: Errors:
-`404 Not found` - The requested category does not exist
-
-##### :heavy_check_mark: On succes:
-`200 OK` - returns a JSON object with the removed category.
+`200 OK` - returns a JSON object with all current point settings.
