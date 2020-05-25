@@ -35,6 +35,7 @@ The `post endpoints` **require** all body data as described.
   - `seats` (**required**, int, min:0) - Total available seats.
   - `postal_code` (**required**, string, NL/BE/DE postal code) - Postal code of the location.
   - `hnum` (**required**, string, max:191) - House number of the location.
+  - `categories` (**required**, array, uuids) - Array containing the UUIDs from the categories you wish to add.
   - `notification` (**required**, bool) - True if you want to send a mail about the new event.
   - `rockstar` (**required**, bool) - True if you want this event to be rockstars only.
   
