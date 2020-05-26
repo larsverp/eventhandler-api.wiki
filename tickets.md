@@ -13,7 +13,7 @@ The `tickets` endpoind is used to subscribe to an event. And creating and sendin
 
 ### :book: Get tickets(get method)
 The `get endpoints` do not use any body text.
-- `/api/tickets` returns all tickets, containing an event_id.
+- `/api/tickets` returns all tickets, containing an event_id. (Returns the tickets belonging to the current user)
 
 ##### :x: Errors:
 - `[]` - There are no tickets to show
