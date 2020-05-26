@@ -46,6 +46,7 @@ The `put endpoints` do not require anything in the body. Only add the fields you
   - `last_name` (string, max:191) - The last name.
   - `postal_code` (NL|DE|BE Postal code) - The postal code.
   - `password` (string, max:191) - The users password.
+  - `role` (string has to be: guest, partner, rockstar or admin) - Change the users role
   
 ##### :x: Errors:
 - Errors are equal to the `create endpoint`
