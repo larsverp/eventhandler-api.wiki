@@ -63,7 +63,7 @@ The `post endpoint` **require** all body data as described.
 
 <br>
 
-### 🖨️ : Download ticket as pdf (get method)
+### 🖨️ Download ticket as pdf (get method)
 
 The `get endpoints` **require** no body data as described.
 - `/api/download/ticket/{event-id}` returns status `200 - OK`.
